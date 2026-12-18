@@ -33,9 +33,9 @@ https://raw.githubusercontent.com/JuseokOh0907/workstation/main/version.json
 
 ## 새 버전 올리는 순서 (중요: 순서를 지켜 주세요)
 
-1. **Release를 먼저 만듭니다.** 태그 `vX.Y.Z`를 만들고 APK를 첨부합니다.
-2. APK 주소가 실제로 받아지는지 확인합니다.
-3. **그다음에 `version.json`을 바꿔서 push합니다.**
+1. **Release를 먼저 만듭니다.** GitHub 웹의 Releases → Draft a new release에서 태그 `vX.Y.Z`를 만들고 `Workstation_X.Y.Z.apk`를 첨부합니다.
+2. **`version.json`을 바꿉니다.** 소스 저장소의 `Tools/Release/Publish-Version.ps1`이 APK 주소가 실제로 받아지는지 확인한 뒤 `version.json`과 CHANGELOG를 준비합니다.
+3. **GitHub Desktop에서 commit → Push origin** 합니다.
 
 순서를 거꾸로 하면 앱이 새 버전을 안내하는데, 정작 받기 링크가 깨지는 시간이 생깁니다.
 `raw.githubusercontent.com`은 약 5분 동안 캐시하므로 push한 뒤 바로 반영되지 않을 수 있습니다.
