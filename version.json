@@ -1,8 +1,8 @@
 {
-    "versionCode":  6,
-    "versionName":  "0.4.1",
-    "apkUrl":  "https://github.com/JuseokOh0907/workstation/releases/download/v0.4.1/Workstation_0.4.1.apk",
-    "sha256":  "96f798ce474895d97cee726a646cbdde1c79c931877e68bb54f382a6160a77da",
-    "notes":  "출시용 서명 키 적용. 0.4.0을 쓰고 있다면 앱을 삭제한 뒤 설치해 주세요 (저장된 스캔 파일은 남고, 최근 목록만 초기화됩니다).",
+    "versionCode":  9,
+    "versionName":  "0.5.2",
+    "apkUrl":  "https://github.com/JuseokOh0907/workstation/releases/download/v0.5.2/Workstation_0.5.2.apk",
+    "sha256":  "0fbc842ad10f99103f3724cb9665b99e3fa5625f5090826bfb0790ed0f22f5a2",
+    "notes":  "스캐너 개편: 촬영·갤러리 범위 지정(자동/수동, 실시간 인식), 스캔 탭 갤러리 스캔, 문서 탭 사진으로 PDF 만들기. 문서 형식 확대: DOC·PPT·RTF·ODF·HTML·MHT·EPUB·XLSB·XPS 열기.",
     "minSupported":  1
 }
