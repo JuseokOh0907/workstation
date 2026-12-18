@@ -1,0 +1,8 @@
+{
+    "versionCode":  5,
+    "versionName":  "0.4.0",
+    "apkUrl":  "https://github.com/JuseokOh0907/workstation/releases/download/v0.4.0/Workstation_0.4.0.apk",
+    "sha256":  "ee0b6225fcd05ba280119b66efdd4b53ea3b9114d9cdce6ac04e59537e27ea52",
+    "notes":  "시작 로딩 화면, 메인 선택 화면, PDF·PPT·워드·HWP 연속 스크롤, HWP/HWPX 열기, 스캔 진행 안내, 새 아이콘, 업데이트 확인",
+    "minSupported":  1
+}
